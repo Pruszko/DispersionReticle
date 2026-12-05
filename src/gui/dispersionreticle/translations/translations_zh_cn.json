@@ -37,7 +37,7 @@
     "If checked, reticle size multiplier is applied only to server reticles."
   ],
   "reticleSize.scale-only-server-reticles.note": [
-    "Vanilla, focused and hybrid reticle will maintain default size."
+    "默认瞄准环、最小环和延迟瞄准环的大小将保持默认。"
   ],
   "focusedReticle.label": "最小落弹环",
   "focusedReticle.header": "最小落弹环",
