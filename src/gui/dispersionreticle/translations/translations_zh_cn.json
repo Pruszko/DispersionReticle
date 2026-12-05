@@ -32,12 +32,12 @@
     "- 0.5814 (作者使用的大小)\n",
     "- 0.5848 (这个问题的发现者们使用的大小)"
   ],
-  "reticleSize.scale-only-server-reticles.header": "Scale only server reticles",
+  "reticleSize.scale-only-server-reticles.header": "仅缩放服务器准星",
   "reticleSize.scale-only-server-reticles.body": [
-    "If checked, reticle size multiplier is applied only to server reticles."
+    "选中后，缩放效果将仅应用于服务器准星。"
   ],
   "reticleSize.scale-only-server-reticles.note": [
-    "Vanilla, focused and hybrid reticle will maintain default size."
+    "原瞄准环、最小环以及延迟瞄准环将保持默认大小。"
   ],
   "focusedReticle.label": "最小落弹环",
   "focusedReticle.header": "最小落弹环",
